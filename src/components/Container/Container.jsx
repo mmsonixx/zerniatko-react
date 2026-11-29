@@ -1,1 +1,2 @@
-export const Container = ({children}) => (<div className="container">{children}</div>);
+import styles from "./Container.module.scss";
+export const Container = ({children}) => (<div className={styles.container}>{children}</div>);

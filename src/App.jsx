@@ -1,4 +1,3 @@
-import "./App.css";
 import { Header } from "./components/Header/Header";
 import { Footer } from "./components/Footer/Footer";
 import { HomePage } from "./pages/HomePage/HomePage";
@@ -9,15 +8,16 @@ import { CreateOrder } from "./pages/CreateOrder/CreateOrder";
 import { AuthPage } from "./pages/AuthPage/AuthPage";
 import { ProfilePage } from "./pages/ProfilePage/ProfilePage";
 
-
 function App() {
-  return <>
-  <Header/>
-  <main>
-    <HomePage/>
-  </main>
-  <Footer/>
-  </>;
+  return (
+    <>
+      <Header />
+      <main>
+        <HomePage />
+      </main>
+      <Footer />
+    </>
+  );
 }
 
 export default App;
