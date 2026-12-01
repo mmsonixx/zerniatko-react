@@ -1,0 +1,116 @@
+@use "../../../styles/mixin" as *;
+.hero {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  &__container {
+    @include flex-position($direction: column);
+  }
+  &__wrapper {
+    max-width: 768px;
+  }
+  &__title {
+    @include title(
+      $size: 40px,
+      $height: 120%,
+      $weight: 700,
+      $spacing: -0.01em
+    );
+    margin-bottom: 8px;
+  }
+
+  &__description {
+    @include text(
+      $size: 16px,
+      $height: 150%,
+      $weight: 400
+    );
+  }
+
+  &__actions {
+    margin-top: 32px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  &__button {
+    border: 1px solid var(--color-saffron-mango);
+    border-radius: 100px;
+    padding: 6px 12px;
+    height: 33px;
+    background: var(--color-saffron-mango);
+
+    @include text(
+      $color: var(--color-neutral-darkest),
+      $size: 14px,
+      $height: 150%,
+      $weight: 500
+    );
+  }
+  &__button-secondary {
+    border: 1px solid var(--opacity-transparent);
+    border-radius: 100px;
+    padding: 6px 12px;
+    height: 33px;
+    background: var(--opacity-neutral-darkest-5);
+
+    @include text(
+      $color: var(--color-neutral-darkest),
+      $size: 14px,
+      $height: 150%,
+      $weight: 500
+    );
+  }
+  &__image img {
+    border-radius: 16px;
+    min-width: 315px;
+    min-height: 240px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .hero {
+    &__wrapper {
+      max-width: 1440px;
+    }
+    &__image img {
+      min-width: 612px;
+      min-height: 467px;
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .hero {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    &__container {
+     @include flex-position($direction: row);
+    }
+    &__wrapper {
+      max-width: 570px;
+    }
+    &__title {
+      @include title($size: 56px);
+      margin-bottom: 24px;
+    }
+
+    &__description {
+      @include text($size: 18px);
+    }
+
+    &__button {
+      height: 36px;
+      @include text($size: 16px);
+    }
+    &__button-secondary {
+      height: 36px;
+      @include text($size: 16px);
+      font-size: 16px;
+    }
+    &__image img {
+      min-width: 806px;
+      min-height: 612px;
+    }
+  }
+}

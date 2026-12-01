@@ -1,0 +1,247 @@
+@use "../../styles/mixin" as *;
+.footer {
+  padding: 48px 0 48px;
+  background: var(--color-scheme-6-background);
+  &__container {
+    @include flex-position($direction: column, $vertically: center);
+  }
+
+  &__logo {
+    width: 84px;
+    height: 36px;
+    margin-bottom: 40px;
+  }
+
+  &__logo-icon {
+  }
+
+  &__navigation {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__heading {
+    margin-bottom: 16px;
+    @include text(
+      $color: var(--color-scheme-6-text),
+      $size: 14px,
+      $height: 150%,
+      $weight: 600
+    );
+    text-align: center;
+  }
+
+  &__list {
+    @include flex-position($gap: 16px, $direction: column);
+  }
+
+  &__item {
+    @include text(
+      $color: var(--color-scheme-6-text),
+      $size: 12px,
+      $height: 150%,
+      $weight: 400
+    );
+    text-align: center;
+  }
+
+  &__subscribe {
+    margin-top: 32px;
+    min-width: 335px;
+  }
+  &__heading-form {
+    margin-bottom: 16px;
+    @include text(
+      $color: var(--color-scheme-6-text),
+      $size: 14px,
+      $height: 150%,
+      $weight: 600
+    );
+  }
+
+  &__description {
+    @include text(
+      $color: var(--color-scheme-6-text),
+      $size: 14px,
+      $height: 150%,
+      $weight: 400
+    );
+  }
+
+  &__form {
+    margin-top: 24px;
+    display: flex;
+    gap: 16px;
+  }
+
+  &__input {
+    @include text(
+      $color: var(--opacity-neutral-darkest-60),
+      $size: 14px,
+      $height: 150%,
+      $weight: 400
+    );
+    background: var(--opacity-transparent);
+    border: 1px solid var(--opacity-neutral-darkest-15);
+    border-radius: 16px;
+    padding: 8px;
+    width: 208px;
+    height: 37px;
+  }
+  &__input:focus,
+  &__input:hover {
+    border: 1px solid var(--color-scheme-1-accent);
+    background: var(--opacity-transparent);
+  }
+
+  &__button {
+    @include text(
+      $color: var(--color-neutral-darkest),
+      $size: 14px,
+      $height: 150%,
+      $weight: 500
+    );
+    border: 1px solid var(--opacity-transparent);
+    border-radius: 100px;
+    padding: 6px 12px;
+    width: 111px;
+    height: 33px;
+    background: var(--opacity-neutral-darkest-5);
+  }
+  &__divider {
+    border: 1px solid var(--color-scheme-6-border);
+    height: 0;
+    margin-bottom: 32px;
+    margin-top: 40px;
+  }
+  &__bottom {
+    @include flex-position($direction: column);
+  }
+
+  &__copyright {
+    @include text(
+      $color: var(--color-scheme-6-text),
+      $size: 12px,
+      $height: 150%,
+      $weight: 400
+    );
+    margin-bottom: 16px;
+  }
+
+  &__socials {
+  }
+  &__links {
+    @include flex-position($gap: 12px);
+  }
+  &__icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .footer {
+    &__container {
+      @include flex-position(
+        $horizontally: space-between,
+        $vertically: flex-start
+      );
+    }
+    &__logo {
+      margin-bottom: 0;
+    }
+    &__subscribe {
+      margin-top: 0;
+      width: 400px;
+    }
+    &__input {
+      width: 273px;
+    }
+    &__bottom {
+      @include flex-position($horizontally: space-between);
+    }
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .footer {
+    padding: 80px 0 80px;
+
+    &__heading {
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 16px,
+        $height: 150%,
+        $weight: 600
+      );
+    }
+
+    &__item {
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 14px,
+        $height: 150%,
+        $weight: 400
+      );
+    }
+
+    &__subscribe {
+      width: 400px;
+    }
+    &__heading-form {
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 16px,
+        $height: 150%,
+        $weight: 600
+      );
+    }
+
+    &__description {
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 16px,
+        $height: 150%,
+        $weight: 600
+      );
+    }
+
+    &__input {
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 16px,
+        $height: 150%,
+        $weight: 600
+      );
+      width: 260px;
+      height: 40px;
+    }
+
+    &__button {
+      width: 124px;
+      height: 36px;
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 16px,
+        $height: 150%,
+        $weight: 600
+      );
+    }
+    &__bottom {
+      @include flex-position($horizontally: space-between);
+    }
+
+    &__copyright {
+      @include text(
+        $color: var(--color-scheme-6-text),
+        $size: 14px,
+        $height: 150%,
+        $weight: 400
+      );
+    }
+  }
+}
