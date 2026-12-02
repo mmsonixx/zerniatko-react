@@ -1,9 +1,12 @@
 import { Container } from "../../../components/Container/Container";
-import { GoodsList } from "../../../components/GoodsList/GoodsList";
-export const PopularGoods = () => (<section className="popularGoods">
+import { GoodsSlider } from "./GoodsSlider/GoodsSlider";
+import styles from "./PopularGoods.module.scss";
+export const PopularGoods = () => (<section className={styles["popularGoods"]}>
 <Container>
-    <h2 className="popularGoods__title">Популярні товари</h2>
-    <button className="popularGoods__button">Всі товари</button>
-<GoodsList/>
+    <div className={styles["popularGoods__container"]}>
+    <h2 className={styles["popularGoods__title"]}>Популярні товари</h2>
+    <button className={styles["popularGoods__button"]}>Всі товари</button>
+    </div>
+<GoodsSlider/>
 </Container>
 </section>);
