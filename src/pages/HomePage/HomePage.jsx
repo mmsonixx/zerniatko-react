@@ -11,8 +11,8 @@ export const HomePage = () => (
       <Hero />
       {/* <PopularGoods /> */}
       <Benefits />
-      {/* <PopularCategories/>
-      <LastReviews /> */}
+      <PopularCategories/>
+      {/* <LastReviews /> */}
     </Container>
   </section>
 );

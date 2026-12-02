@@ -1,0 +1,128 @@
+
+@use "../../../../styles/mixin" as *;
+
+.categories {
+  &__list {
+    position: relative;
+    width: 100%;
+  }
+
+  &__item {
+    list-style: none;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.5 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    @include text(
+      $color: var(--color-scheme-4-text),
+      $size: 18px,
+      $height: 150%,
+      $weight: 600
+    );
+
+    margin-bottom: 8px;
+  }
+
+  &__info {
+    @include text(
+      $color: var(--color-scheme-4-text),
+      $size: 14px,
+      $height: 150%,
+      $weight: 400
+    );
+  }
+}
+
+// Пагинация
+.categories__list {
+  :global(.swiper-pagination) {
+    position: static !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+    transform: none !important;
+  }
+
+  :global(.swiper-pagination-bullet) {
+    width: 8px;
+    height: 8px;
+    margin: 0 !important;
+    background-color: #c9c2b5;
+    opacity: 1;
+  }
+
+  :global(.swiper-pagination-bullet-active) {
+    background-color: #111;
+  }
+}
+
+
+.categories__list {
+  :global(.swiper-button-prev),
+  :global(.swiper-button-next) {
+    width: 40px !important;
+    height: 40px !important;
+
+    top: 112px !important;
+    margin: 0 !important;
+
+    border-radius: 50%;
+    background-color: #ffce45;
+    color: #171717;
+
+    opacity: 1 !important;
+    transition: background-color 250ms ease;
+
+    &::after {
+      font-size: 17px !important;
+      font-weight: 500;
+    }
+
+    &:hover {
+      background-color: #f5b900;
+    }
+  }
+
+  :global(.swiper-button-prev) {
+    left: 8px !important;
+  }
+
+  :global(.swiper-button-next) {
+    right: 8px !important;
+  }
+
+  // Убираем прозрачность неактивной стрелки
+  :global(.swiper-button-disabled) {
+    opacity: 1 !important;
+    pointer-events: none;
+  }
+}
+
+
+// Планшет
+@media screen and (min-width: 768px) {
+  .categories {
+    &__img {
+      aspect-ratio: 1.2 / 1;
+    }
+  }
+}
+
+// Десктоп
+@media screen and (min-width: 1200px) {
+  .categories {
+    &__img {
+      aspect-ratio: 1.3 / 1;
+    }
+  }
+}
