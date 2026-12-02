@@ -1,0 +1,88 @@
+@use "../../../styles/mixin" as *;
+.benefits {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  &__title {
+    @include title(
+      $color: var(--color-scheme-4-text),
+      $size: 36px,
+      $height: 120%,
+      $weight: 700,
+      $spacing: -0.01em
+    );
+    margin-bottom: 40px;
+  }
+  &__list {
+    @include flex-position($gap: 32px, $direction: column);
+  }
+  &__item {
+    @include flex-position(
+      $gap: 12px,
+      $direction: column,
+      $vertically: flex-start
+    );
+  }
+  &__icon {
+    width: 48px;
+    height: 48px;
+  }
+  &__item-title {
+    @include title(
+      $color: var(--color-scheme-4-text),
+      $size: 24px,
+      $height: 130%,
+      $weight: 700,
+      $spacing: -0.01em
+    );
+  }
+  &__info {
+    @include text(
+      $color: var(--color-scheme-4-text),
+      $size: 14px,
+      $height: 150%,
+      $weight: 400
+    );
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .benefits {
+    &__list {
+      @include flex-position(
+        $gap: 32px 32px,
+        $vertically: flex-start,
+        $horizontally: flex-start
+      );
+      flex-wrap: wrap;
+    }
+    &__item {
+      width: calc(50% - 16px);
+      &:last-child {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .benefits {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    &__title {
+      @include title($size: 48px);
+    }
+    &__list {
+      flex-wrap: nowrap;
+    }
+    &__item {
+      width: calc(33.333% - 22px);
+
+      &:last-child {
+        width: calc(33.333% - 22px);
+      }
+    }
+    &__info {
+      @include text($size: 16px);
+    }
+  }
+}

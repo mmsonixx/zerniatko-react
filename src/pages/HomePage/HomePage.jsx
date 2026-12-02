@@ -9,9 +9,9 @@ export const HomePage = () => (
   <section className={styles["homePage"]}>
     <Container>
       <Hero />
-      {/* <PopularGoods />
+      {/* <PopularGoods /> */}
       <Benefits />
-      <PopularCategories/>
+      {/* <PopularCategories/>
       <LastReviews /> */}
     </Container>
   </section>
