@@ -1,0 +1,74 @@
+@use "../../styles/mixin" as *;
+.categories__list {
+  @include flex-position($gap: 32px, $direction: column);
+  margin-bottom: 46px;
+}
+.categories__item {
+  display: flex;
+  flex-direction: column;
+}
+.categories__img {
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+.categories__container {
+  height: 77px;
+}
+.categories__title {
+    background-color: transparent;
+  @include text(
+    $color: var(--color-scheme-4-text),
+    $size: 18px,
+    $height: 150%,
+    $weight: 600
+  );
+  margin-bottom: 8px;
+}
+.categories__info {
+  @include text(
+    $color: var(--color-scheme-4-text),
+    $size: 14px,
+    $height: 150%,
+    $weight: 400
+  );
+}
+
+@media screen and (min-width: 768px) {
+  .categories__list {
+    @include flex-position($gap: 32px);
+    flex-wrap: wrap;
+  }
+  .categories__item {
+    width: 336px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .categories__list {
+  }
+  .categories__item {
+    width: 416px;
+  }
+  .categories__img {
+    height: 277px;
+  }
+  .categories__container {
+    height: 86px;
+  }
+  .categories__title {
+    @include text(
+      $color: var(--color-scheme-4-text),
+      $size: 20px,
+      $height: 150%,
+      $weight: 600
+    );
+  }
+  .categories__info {
+    @include text(
+      $color: var(--color-scheme-4-text),
+      $size: 16px,
+      $height: 150%,
+      $weight: 400
+    );
+  }
+}

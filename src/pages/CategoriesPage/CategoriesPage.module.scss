@@ -1,0 +1,38 @@
+@use "../../styles/mixin" as *;
+.categoriesPage {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  &__title {
+    @include text(
+      $color: var(--color-scheme-4-text),
+      $size: 36px,
+      $height: 120%,
+      $weight: 700,
+      $spacing: -0.01em
+    );
+    margin-bottom: 40px;
+  }
+}
+   
+    
+@media screen and (min-width: 768px) {
+  
+  }
+
+@media screen and (min-width: 1440px) {
+  .categoriesPage {
+    padding-top: 112px;
+    padding-bottom: 112px;
+    &__title {
+      @include title(
+        $color: var(--color-scheme-4-text),
+        $size: 48px,
+        $height: 120%,
+        $weight: 700,
+        $spacing: -0.01em
+      );
+    }
+    
+  }
+  
+}

@@ -1,0 +1,12 @@
+@use "../../styles/mixin" as *;
+.goods__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  margin-left: 32px;
+}

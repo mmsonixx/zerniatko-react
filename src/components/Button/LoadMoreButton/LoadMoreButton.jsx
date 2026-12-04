@@ -1,1 +1,2 @@
-export const LoadMoreButton = () => (<><button className="loadMoreButton">Показати більше</button></>);
+import styles from "./LoadMoreButton.module.scss";
+export const LoadMoreButton = () => (<><button className={styles["loadMoreButton"]}>Показати більше</button></>);

@@ -1,0 +1,150 @@
+@use "../../../styles/mixin" as *;
+
+.categoriesFilter {
+  width: 100%;
+  max-width: 280px;
+  color: var(--color-scheme-5-text);
+
+
+  &__top {
+    @include flex-position($horizontally: space-between);
+
+    margin-bottom: 24px;
+
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+    }
+  }
+
+  &__reset-btn {
+    padding: 0;
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    color: inherit;
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  &__category-item {
+    font-size: 14px;
+  }
+
+  &__category-link {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.65;
+    }
+
+    &--active {
+      color: inherit;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+  }
+
+  &__divider {
+    border: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+    margin: 28px 0 24px;
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__section-header {
+    @include flex-position($horizontally: space-between);
+
+    margin-bottom: 20px;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+
+  &__brand-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    cursor: pointer;
+
+    input {
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      accent-color: var(--color-saffron-mango);
+      cursor: pointer;
+    }
+  }
+
+  &__price-slider-wrapper {
+    padding: 8px 4px 0;
+  }
+
+  &__slider-track {
+    position: relative;
+    height: 4px;
+    background: rgba(0, 0, 0, 0.12);
+    margin: 12px 0 20px;
+  }
+
+  &__slider-range {
+    position: absolute;
+    left: 0;
+    width: 30%;
+    height: 100%;
+    background: var(--color-saffron-mango);
+  }
+
+  &__slider-thumb {
+    position: absolute;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    background: #fff;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+
+    &--min {
+      left: 0;
+    }
+
+    &--max {
+      left: 30%;
+    }
+  }
+
+  &__price-values {
+    @include flex-position($horizontally: space-between);
+
+    font-size: 14px;
+  }
+}

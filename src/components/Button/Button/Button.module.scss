@@ -1,0 +1,27 @@
+.button {
+  border: 1px solid var(--color-saffron-mango);
+  border-radius: 100px;
+  padding: 6px 12px;
+  background: var(--color-saffron-mango);
+
+  &--primary {
+    background-color: #6b4226;
+    color: white;
+  }
+
+  &--footer {
+   border: 1px solid var(--opacity-transparent);
+   background: var(--opacity-neutral-darkest-5);
+  }
+
+  &--disabled {
+    border: 1px solid var(--opacity-transparent);
+    background: var(--opacity-neutral-darkest-5);
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  &:not(:disabled) {
+    cursor: pointer;
+  }
+}

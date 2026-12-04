@@ -1,0 +1,47 @@
+@use "../../styles/mixin" as *;
+
+.goodsPage {
+  padding-top: 112px;
+  padding-bottom: 112px;
+
+  &__container {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  &__content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__title {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: -0.01em;
+    color: var(--color-scheme-1-text);
+  }
+}
+
+@media screen and (min-width: 768px) {
+}
+
+@media screen and (min-width: 1440px) {
+  .goodsPage {
+    &__title {
+      @include title(
+        $color: var(--color-scheme-1-text),
+        $size: 48px,
+        $height: 120%,
+        $weight: 700,
+        $spacing: -0.01em
+      );
+      margin-bottom: 40px;
+    }
+    &__button {
+      margin-top: 32px;
+    }
+  }
+}

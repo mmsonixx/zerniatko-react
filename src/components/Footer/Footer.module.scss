@@ -81,17 +81,28 @@
       $height: 150%,
       $weight: 400
     );
+
     background: var(--opacity-transparent);
     border: 1px solid var(--opacity-neutral-darkest-15);
     border-radius: 16px;
     padding: 8px;
     width: 208px;
     height: 37px;
-  }
-  &__input:focus,
-  &__input:hover {
-    border: 1px solid var(--color-scheme-1-accent);
-    background: var(--opacity-transparent);
+    &::placeholder {
+      font-family: var(--font-family);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--opacity-neutral-darkest-60);
+    }
+    &:focus,
+    &:hover {
+      border: 1px solid #e6a714;
+      background: var(--opacity-transparent);
+    }
+
+    &:not(:placeholder-shown):invalid {
+      border: 1px solid red;
+    }
   }
 
   &__button {

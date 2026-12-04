@@ -1,71 +1,74 @@
-export const CategoriesFilter = () => (
-  <section className="categoriesFilter">
-    <h2 className="page-title">Всі товари</h2>
 
-    <div className="filter-top">
+import styles from "./CategoriesFilter.module.scss";
+
+export const CategoriesFilter = () => (
+  <section className={styles["categoriesFilter"]}>
+   
+
+    <div className={styles["categoriesFilter__top"]}>
       <h3>Фільтри</h3>
-      <button type="button" className="reset-btn">
+      <button type="button" className={styles["categoriesFilter__reset-btn"]}>
         Очистити всі
       </button>
     </div>
 
     <nav>
-      <ul className="category__list">
-        <li className="category__item">
-          <a href="#" className="active">
+      <ul className={styles["categoriesFilter__category-list"]}>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link--active"]}>
             Усі
           </a>
         </li>
-        <li className="category__item">
-          <a href="#">Кава в зернах</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Кава в зернах</a>
         </li>
-        <li className="category__item">
-          <a href="#">Мелена кава</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Мелена кава</a>
         </li>
-        <li className="category__item">
-          <a href="#">Кавоварки та аксесуари</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Кавоварки та аксесуари</a>
         </li>
-        <li className="category__item">
-          <a href="#">Гаджети для бариста</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Гаджети для бариста</a>
         </li>
-        <li className="category__item">
-          <a href="#">Чашки та термоси</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Чашки та термоси</a>
         </li>
-        <li className="category__item">
-          <a href="#">Фільтри та витратні матеріали</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Фільтри та витратні матеріали</a>
         </li>
-        <li className="category__item">
-          <a href="#">Капсульна кава</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Капсульна кава</a>
         </li>
-        <li className="category__item">
-          <a href="#">Розчинна кава</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Розчинна кава</a>
         </li>
-        <li className="category__item">
-          <a href="#">Сиропи та добавки</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Сиропи та добавки</a>
         </li>
-        <li className="category__item">
-          <a href="#">Подарункові набори</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Подарункові набори</a>
         </li>
-        <li className="category__item">
-          <a href="#">Зберігання кави</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Зберігання кави</a>
         </li>
-        <li className="category__item">
-          <a href="#">Печиво та солодощі до кави</a>
+        <li className={styles["categoriesFilter__category-item"]}>
+          <a href="#" className={styles["categoriesFilter__category-link"]}>Печиво та солодощі до кави</a>
         </li>
       </ul>
     </nav>
 
-    <hr className="divider" />
+    <hr className={styles["categoriesFilter__divider"]} />
 
-    <div className="filter__section">
-      <div className="filter__section-header">
-        <h3>Бренд / Виробник</h3>
-        <button type="button" className="reset-btn">
+    <div className={styles["categoriesFilter__section"]}>
+      <div className={styles["categoriesFilter__section-header"]}>
+        <h3>Бренд/Виробник</h3>
+        <button type="button" className={styles["categoriesFilter__reset-btn"]}>
           Очистити
         </button>
       </div>
 
-      <div className="brand-list">
+      <div className={styles["categoriesFilter__brand-list"]}>
         {[
           ["lavazza", "Lavazza"],
           ["illy", "Illy"],
@@ -76,7 +79,7 @@ export const CategoriesFilter = () => (
           ["foundation", "Foundation Coffee Roasters"],
           ["rocket-espresso", "Rocket Espresso"],
         ].map(([value, label]) => (
-          <label className="checkbox-item" key={value}>
+          <label className={styles["categoriesFilter__checkbox-item"]} key={value}>
             <input type="checkbox" name="brand" value={value} />
             <span>{label}</span>
           </label>
@@ -84,22 +87,22 @@ export const CategoriesFilter = () => (
       </div>
     </div>
 
-    <hr className="divider" />
+    <hr className={styles["categoriesFilter__divider"]} />
 
-    <div className="filter__section">
-      <div className="filter__section-header">
+    <div className={styles["categoriesFilter__section"]}>
+      <div className={styles["categoriesFilter__section-header"]}>
         <h3>Ціна</h3>
-        <button type="button" className="reset-btn">
+        <button type="button" className={styles["categoriesFilter__reset-btn"]}>
           Очистити
         </button>
       </div>
 
-      <div className="price__slider-wrapper">
-        <div className="slider-track">
-          <div className="slider-range" />
+      <div className={styles["categoriesFilter__price-slider-wrapper"]}>
+        <div className={styles["categoriesFilter__slider-track"]}>
+          <div className={styles["categoriesFilter__slider-range"]} />
 
           <div
-            className="slider-thumb min"
+            className={`${styles["categoriesFilter__slider-thumb"]} ${styles["categoriesFilter__slider-thumb--min"]}`}
             role="slider"
             aria-label="Мінімальна ціна"
             aria-valuemin="0"
@@ -108,7 +111,7 @@ export const CategoriesFilter = () => (
           />
 
           <div
-            className="slider-thumb max"
+            className={`${styles["categoriesFilter__slider-thumb"]} ${styles["categoriesFilter__slider-thumb--max"]}`}
             role="slider"
             aria-label="Максимальна ціна"
             aria-valuemin="0"
@@ -117,7 +120,7 @@ export const CategoriesFilter = () => (
           />
         </div>
 
-        <div className="price-values">
+        <div className={styles["categoriesFilter__price-values"]}>
           <span>0 ₴</span>
           <span>5000 ₴</span>
         </div>

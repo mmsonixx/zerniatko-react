@@ -1,0 +1,136 @@
+@use "../../../styles/mixin" as *;
+.good {
+  &__item {
+  }
+
+  &__item-image-wrapper {
+  }
+
+  &__item-image {
+  }
+
+  &__item-content {
+  }
+
+  &__item-rating {
+  }
+
+  &__item-title {
+  }
+
+  &__item-description {
+  }
+
+  &__item-price {
+  }
+
+  &__item-button {
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .good {
+    &__item {
+    }
+
+    &__item-image-wrapper {
+    }
+
+    &__item-image {
+    }
+
+    &__item-content {
+    }
+
+    &__item-rating {
+    }
+
+    &__item-title {
+    }
+
+    &__item-description {
+    }
+
+    &__item-price {
+    }
+
+    &__item-button {
+    }
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .good {
+    padding-bottom: 112px;
+    padding-top: 112px;
+    &__item {
+      width: 304px;
+    }
+
+    &__item-image-wrapper {
+      margin-bottom: 16px;
+    }
+
+    &__item-image {
+      width: 304px;
+      border-radius: 16px;
+    }
+
+    &__item-content {
+    }
+
+    &__item-rating {
+    }
+
+    &__item-title {
+      @include text(
+        $color: var(--color-scheme-1-text),
+        $size: 18px,
+        $height: 150%,
+        $weight: 600
+      );
+
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    &__item-description {
+      @include text(
+        $color: var(--color-scheme-1-text),
+        $size: 14px,
+        $height: 150%,
+        $weight: 400
+      );
+
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    &__item-price {
+   @include text(
+        $color: var(--color-scheme-1-text),
+        $size: 18px,
+        $height: 150%,
+        $weight: 600
+      );
+    }
+
+    &__item-button {
+      @include text(
+        $color: var(--color-neutral-darkest),
+        $size: 16px,
+        $height: 120%,
+        $weight: 500
+      );
+      border: 1px solid var(--opacity-transparent);
+      border-radius: 100px;
+      padding: 4px 10px;
+      width: 304px;
+      height: 40px;
+      background: var(--opacity-neutral-darkest-5);
+      margin-top: 12px;
+    }
+  }
+}

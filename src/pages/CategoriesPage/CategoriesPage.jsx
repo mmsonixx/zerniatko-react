@@ -1,10 +1,13 @@
 import { Container } from "../../components/Container/Container";
 import { CategoriesList } from "../../components/CategoriesList/CategoriesList";
 import { LoadMoreButton } from "../../components/Button/LoadMoreButton/LoadMoreButton";
-export const CategoriesPage = () => (<section className="CategoriesPage">
+import styles from "./CategoriesPage.module.scss";
+export const CategoriesPage = () => (<section className={styles["categoriesPage"]}>
 <Container>
-    <h2 className="categoriesPage__title">Категорії</h2>
+    <div className={styles["categoriesPage__container"]}>
+    <h2 className={styles["categoriesPage__title"]}>Категорії</h2>
 <CategoriesList/>
-<LoadMoreButton/>
+<LoadMoreButton className={styles["categoriesPage__button"]}/>
+</div>
 </Container>
 </section>);

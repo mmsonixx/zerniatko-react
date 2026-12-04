@@ -1,18 +1,19 @@
 import { categories } from "../../data/categoriesData";
-
+import styles from "./CategoriesList.module.scss";
 export const CategoriesList = () => (
-  <ul className="categories__list">
+  <ul className={styles["categories__list"]}>
     {categories.map((category) => (
-      <li className="categories__item" key={category.id}>
+      <li className={styles["categories__item"]} key={category.id}>
         <img
           src={category.image}
           alt={category.title}
-          className="categories__img"
+          className={styles["categories__img"]}
         />
+        <div className={styles["categories__container"]}>
+          <button className={styles["categories__title"]}>{category.title}</button>
 
-        <h3 className="categories__title">{category.title}</h3>
-
-        <p className="categories__info">{category.description}</p>
+          <p className={styles["categories__info"]}>{category.description}</p>
+        </div>
       </li>
     ))}
   </ul>
