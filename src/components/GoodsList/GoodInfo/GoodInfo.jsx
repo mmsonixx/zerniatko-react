@@ -1,4 +1,6 @@
+
 import styles from "./GoodInfo.module.scss";
+
 export const GoodInfo = ({ good }) => {
   return (
     <li className={styles["good__item"]}>
@@ -25,7 +27,7 @@ export const GoodInfo = ({ good }) => {
         </p>
 
         <p className={styles["good__item-price"]}>
-           {good.price.value} {good.price.currency}
+          {good.price.value} {good.price.currency}
         </p>
 
         <button className={styles["good__item-button"]}>

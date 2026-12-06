@@ -1,136 +1,138 @@
 @use "../../../styles/mixin" as *;
+
 .good {
   &__item {
+    width: 100%;
+    min-width: 0;
   }
 
   &__item-image-wrapper {
+    width: 100%;
+    margin-bottom: 16px;
   }
 
   &__item-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
   }
 
   &__item-content {
+    width: 100%;
   }
 
   &__item-rating {
+    font-size: 14px;
+    margin-bottom: 8px;
   }
 
   &__item-title {
+    @include text(
+      $color: var(--color-scheme-1-text),
+      $size: 18px,
+      $height: 150%,
+      $weight: 600
+    );
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   &__item-description {
+    @include text(
+      $color: var(--color-scheme-1-text),
+      $size: 14px,
+      $height: 150%,
+      $weight: 400
+    );
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   &__item-price {
+    @include text(
+      $color: var(--color-scheme-1-text),
+      $size: 18px,
+      $height: 150%,
+      $weight: 600
+    );
   }
 
   &__item-button {
+    @include text(
+      $color: var(--color-neutral-darkest),
+      $size: 16px,
+      $height: 120%,
+      $weight: 500
+    );
+
+    border: 1px solid var(--opacity-transparent);
+    border-radius: 100px;
+    padding: 4px 10px;
+    width: 100%;
+    min-height: 40px;
+    background: var(--opacity-neutral-darkest-5);
+    margin-top: 12px;
+    cursor: pointer;
   }
 }
 
-@media screen and (min-width: 768px) {
+// Планшет
+@media screen and (min-width: 768px) and (max-width: 1439px) {
   .good {
     &__item {
-    }
-
-    &__item-image-wrapper {
+      width: 100%;
     }
 
     &__item-image {
-    }
-
-    &__item-content {
-    }
-
-    &__item-rating {
+      width: 100%;
     }
 
     &__item-title {
+      font-size: 16px;
     }
 
     &__item-description {
+      font-size: 13px;
     }
 
     &__item-price {
+      font-size: 16px;
     }
 
     &__item-button {
+      font-size: 14px;
     }
   }
 }
 
+// Мобильный
+@media screen and (max-width: 767px) {
+  .good {
+    &__item {
+      width: 100%;
+    }
+
+    &__item-image {
+      width: 100%;
+    }
+  }
+}
+
+// Десктоп
 @media screen and (min-width: 1440px) {
   .good {
-    padding-bottom: 112px;
-    padding-top: 112px;
     &__item {
-      width: 304px;
-    }
-
-    &__item-image-wrapper {
-      margin-bottom: 16px;
+      width: 100%;
     }
 
     &__item-image {
-      width: 304px;
+      width: 100%;
       border-radius: 16px;
-    }
-
-    &__item-content {
-    }
-
-    &__item-rating {
-    }
-
-    &__item-title {
-      @include text(
-        $color: var(--color-scheme-1-text),
-        $size: 18px,
-        $height: 150%,
-        $weight: 600
-      );
-
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    &__item-description {
-      @include text(
-        $color: var(--color-scheme-1-text),
-        $size: 14px,
-        $height: 150%,
-        $weight: 400
-      );
-
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    &__item-price {
-   @include text(
-        $color: var(--color-scheme-1-text),
-        $size: 18px,
-        $height: 150%,
-        $weight: 600
-      );
-    }
-
-    &__item-button {
-      @include text(
-        $color: var(--color-neutral-darkest),
-        $size: 16px,
-        $height: 120%,
-        $weight: 500
-      );
-      border: 1px solid var(--opacity-transparent);
-      border-radius: 100px;
-      padding: 4px 10px;
-      width: 304px;
-      height: 40px;
-      background: var(--opacity-neutral-darkest-5);
-      margin-top: 12px;
     }
   }
 }
