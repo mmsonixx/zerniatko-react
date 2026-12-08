@@ -13,7 +13,7 @@ function App() {
     <>
       <Header />
       <main>
-        <GoodsPage />
+        <ProfilePage />
       </main>
       <Footer />
     </>

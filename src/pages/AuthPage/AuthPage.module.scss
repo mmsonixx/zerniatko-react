@@ -1,0 +1,191 @@
+
+@use "../../styles/mixin" as *;
+
+.authPage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 20px;
+
+  background: var(--color-scheme-1-background);
+  color: var(--color-scheme-5-text);
+
+  &__logo {
+    position: absolute;
+    top: 24px;
+    left: 32px;
+
+    display: block;
+    width: 100px;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__container {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+  }
+
+  // Tabs
+  &__tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto 28px;
+  }
+
+  &__radio {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+
+    &:focus-visible + .authPage__tab {
+      outline: 2px solid var(--color-saffron-mango);
+      outline-offset: 4px;
+    }
+
+    &#login:checked + .authPage__tab,
+    &#register:checked + .authPage__tab {
+      border-bottom-color: var(--color-scheme-5-text);
+      font-weight: 600;
+    }
+  }
+
+  &__tab {
+    display: flex;
+    justify-content: center;
+
+    width: 50%;
+    padding: 10px 0;
+
+    border-bottom: 1px solid var(--opacity-neutral-darkest-15);
+
+    font-size: 13px;
+    font-weight: 400;
+    text-align: center;
+
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+
+    &:hover {
+      border-bottom-color: var(--color-scheme-5-text);
+    }
+  }
+
+  // Forms
+  &__forms {
+    width: 100%;
+  }
+
+  &__login {
+    display: block;
+  }
+
+  &__registration {
+    display: none;
+  }
+
+  // Switching forms
+  &__radio#register:checked ~ .authPage__forms {
+    .authPage__login {
+      display: none;
+    }
+
+    .authPage__registration {
+      display: block;
+    }
+  }
+
+  &__copyright {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+
+    width: 100%;
+    margin: 0;
+    padding: 0 16px;
+
+    font-size: 11px;
+    text-align: center;
+  }
+}
+
+// Desktop
+@media screen and (min-width: 1024px) {
+  .authPage {
+    padding: 80px 32px;
+
+    &__container {
+      max-width: 450px;
+    }
+
+    &__tabs {
+      max-width: 350px;
+      margin-bottom: 28px;
+    }
+  }
+}
+
+// Tablet
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .authPage {
+    padding: 80px 24px;
+
+    &__container {
+      max-width: 420px;
+    }
+
+    &__logo {
+      top: 24px;
+      left: 24px;
+    }
+  }
+}
+
+// Mobile
+@media screen and (max-width: 767px) {
+  .authPage {
+    min-height: 100vh;
+    padding: 100px 20px 80px;
+
+    &__logo {
+      top: 20px;
+      left: 20px;
+      width: 90px;
+    }
+
+    &__container {
+      max-width: 100%;
+    }
+
+    &__tabs {
+      max-width: 100%;
+      margin-bottom: 24px;
+    }
+
+    &__tab {
+      padding: 12px 0;
+      font-size: 13px;
+    }
+
+    &__copyright {
+      bottom: 16px;
+      font-size: 10px;
+    }
+  }
+}

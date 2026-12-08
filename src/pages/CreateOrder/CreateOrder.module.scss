@@ -1,0 +1,79 @@
+
+@use "../../styles/mixin" as *;
+
+.createOrder {
+  padding: 48px 0 64px;
+  color: var(--color-scheme-5-text);
+
+  &__title {
+    margin-bottom: 40px;
+
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 120%;
+    text-align: center;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  &__goods,
+  &__form {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+// Desktop
+@media screen and (min-width: 1024px) {
+  .createOrder {
+    &__content {
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+    }
+  }
+}
+
+// Tablet
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .createOrder {
+    padding: 40px 0 56px;
+
+    &__title {
+      font-size: 28px;
+      margin-bottom: 32px;
+    }
+
+    &__content {
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+  }
+}
+
+// Mobile
+@media screen and (max-width: 767px) {
+  .createOrder {
+    padding: 32px 0 48px;
+
+    &__title {
+      font-size: 25px;
+      margin-bottom: 28px;
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    &__goods,
+    &__form {
+      width: 100%;
+    }
+  }
+}
