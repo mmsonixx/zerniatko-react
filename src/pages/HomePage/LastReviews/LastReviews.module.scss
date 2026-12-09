@@ -1,0 +1,110 @@
+@use "../../../styles/mixin" as *;
+
+.lastReviews {
+ padding: 64px 0 80px;
+  
+
+  &__title {
+    margin: 0 0 32px;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #171717;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+
+    &::before {
+      content: "★★★★★";
+      margin-bottom: 18px;
+      color: #171717;
+      font-size: 16px;
+      letter-spacing: 1px;
+    }
+  }
+
+  &__text {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #292929;
+  }
+
+  &__name {
+    margin: auto 0 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #171717;
+  }
+
+  &__oreder {
+    font-size: 11px;
+    color: #777;
+    text-decoration: none;
+
+    &:hover {
+      color: #b88618;
+    }
+  }
+}
+
+@media (max-width: 1023px) {
+  .lastReviews {
+    padding: 50px 0 60px;
+
+    &__title {
+      font-size: 28px;
+      margin-bottom: 26px;
+    }
+
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .lastReviews {
+    padding: 40px 0 50px;
+
+    &__title {
+      font-size: 25px;
+      margin-bottom: 24px;
+    }
+
+    &__list {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    &__item::before {
+      margin-bottom: 12px;
+    }
+
+    &__text {
+      font-size: 14px;
+    }
+  }
+}
+
+@media (max-width: 374px) {
+  .lastReviews {
+    &__title {
+      font-size: 22px;
+    }
+  }
+}

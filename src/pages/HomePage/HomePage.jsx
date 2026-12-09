@@ -12,7 +12,7 @@ export const HomePage = () => (
       <PopularGoods />
       <Benefits />
       <PopularCategories/>
-      {/* <LastReviews /> */}
+     <LastReviews /> 
     </Container>
   </section>
 );

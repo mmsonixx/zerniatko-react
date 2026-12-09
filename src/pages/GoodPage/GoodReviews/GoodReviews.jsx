@@ -1,11 +1,27 @@
+
 import { Container } from "../../../components/Container/Container";
 import { ReviewsList } from "../../../components/ReviewsList/ReviewsList";
+import styles from "./GoodReviews.module.scss";
+
 export const GoodReviews = () => (
-  <section className="goodReviews">
+  <section className={styles.goodReviews}>
     <Container>
-      <h2 className="goodReviews__title">Відгуки клієнтів</h2>
-      <button className="goodReviews__button">Залишити відгук</button>
-      <ReviewsList />
+      <div className={styles.goodReviews__container}>
+        <div className={styles.goodReviews__header}>
+          <h2 className={styles.goodReviews__title}>
+            Відгуки клієнтів
+          </h2>
+
+          <button
+            type="button"
+            className={styles.goodReviews__button}
+          >
+            Залишити відгук
+          </button>
+        </div>
+
+        <ReviewsList />
+      </div>
     </Container>
   </section>
 );
