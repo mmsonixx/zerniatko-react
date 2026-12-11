@@ -1,20 +1,32 @@
+
 @use "../../../../styles/mixin" as *;
 
 .goods {
   &__list {
+    width: 100%;
+    overflow: hidden;
   }
 
   &__item {
     list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
   }
 
   &__img {
+    display: block;
     border-radius: 16px;
-    width: 335px;
+    width: 100%;
+    max-width: 335px;
     margin-bottom: 16px;
+    object-fit: cover;
   }
 
   &__title {
+    width: 100%;
+    max-width: 335px;
     @include text(
       $color: var(--color-scheme-4-text),
       $size: 16px,
@@ -25,17 +37,20 @@
   }
 
   &__info {
+    width: 100%;
+    max-width: 335px;
     @include text(
       $color: var(--color-scheme-1-text),
       $size: 12px,
       $height: 150%,
       $weight: 400
     );
-
     margin-bottom: 8px;
   }
 
   &__price {
+    width: 100%;
+    max-width: 335px;
     @include text(
       $color: var(--color-scheme-1-text),
       $size: 16px,
@@ -55,6 +70,7 @@
     display: block;
     box-sizing: border-box;
     width: 100%;
+    max-width: 335px;
     height: 40px;
     border: 1px solid var(--opacity-transparent);
     border-radius: 100px;
@@ -99,6 +115,7 @@
     opacity: 1;
     pointer-events: none;
   }
+
   :global(.swiper-pagination) {
     display: flex;
     justify-content: center;
@@ -121,7 +138,17 @@
     background-color: #111;
   }
 }
+
 @media screen and (min-width: 768px) {
+  .goods {
+    &__item {
+      align-items: flex-start;
+    }
+
+    &__img {
+      max-width: 100%;
+    }
+  }
 }
 
 @media screen and (min-width: 1200px) {
@@ -131,7 +158,6 @@
       border: 1px solid var(--opacity-transparent);
       border-radius: 100px;
       padding: 4px 10px;
-
       height: 40px;
       background: var(--opacity-neutral-darkest-5);
       margin-top: 12px;
